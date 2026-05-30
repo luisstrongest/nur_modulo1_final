@@ -1,0 +1,49 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+out/
+
+# .NET user-specific files
+*.user
+*.rsuser
+*.suo
+*.userprefs
+*.sln.docstates
+
+# IDE folders and settings
+.vs/
+.vscode/
+
+# Rider / ReSharper
+.idea/
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Test and coverage artifacts
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+
+# Logs
+*.log
+
+# Generated files
+*.generated.cs
+*.g.cs
+*.g.i.cs
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
